@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="guide/images/abailia-dark.webp">
-    <img src="guide/images/abailia-light.webp" width="210" alt="abailia">
+    <source media="(prefers-color-scheme: dark)" srcset="guide/images/abailia-dark.png">
+    <img src="guide/images/abailia-light.png" width="210" alt="abailia">
   </picture>
 </p>
 
