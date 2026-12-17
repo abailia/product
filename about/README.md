@@ -1,27 +1,41 @@
-[Home](../README.md) / About abailia
+[abailia](../README.md) / About abailia
 
 # About abailia
 
-abailia develops a mobile journal for people who want to see how eating, activity, work, and rest fit into everyday life. Our starting point is the daily schedule. A meal has a time, a place in a routine, and often a story that a calorie total cannot capture.
+abailia is a personal journal for meals, activities and rest on iPhone and Android. Its starting point is a date. You can plan around appointments, record changes as they happen and look back at the entries behind each daily estimate.
 
-[Visit abailia.com](https://www.abailia.com/) · [Explore the product](../guide/README.md) · [Contact us](../help-center/contact.md)
+[Official website](https://www.abailia.com/) · [Get started](../help-center/getting-started.md) · [What’s new](updates.md) · [Contact abailia](../help-center/contact.md)
 
-<p align="center"><img src="../guide/images/lunch.webp" width="570" alt="A spoonful of tomatoes, cucumbers, and greens being served onto a plate"></p>
+## How a meal moves through the app
 
-## What we want to make easier
+Consider a lunch you expect to eat between two meetings. In **Nutrition**, you can save the ingredients as a recipe and schedule a portion for 12:30 p.m. In **My Day**, the planned meal appears alongside your other commitments. If lunch changes, you can correct the portion or record what you ate instead.
 
-**Planning around real commitments.** A person might plan lunch between appointments, change the portion when the meal arrives, or move a walk to the evening. My Day puts those decisions on the same timeline.
+<p><img src="../guide/images/screens/logged.png" width="354" alt="A rice bowl at 12:30 in Review day is labeled Logged. Its controls include Return to plan, Set meal end and Edit food entry."></p>
 
-**Understanding food in context.** Nutrition lets people build a meal from ingredients, compare portions, and keep a recipe for another day. Moments adds a place for a photo and a private note.
+*The status distinguishes a meal you recorded eating from one you intended to eat. Both can appear in a schedule.*
 
-**Having a more specific conversation.** A dietitian and a client can ask which meal was planned, how a portion was estimated, or which days contribute to a weekly average. The [methods section](../science/README.md) explains the assumptions behind the numbers and where interpretation should stop.
+In **Moments**, you can attach a photo and keep a note about how the meal differed from the plan. For example, a note can explain why you entered half a serving of dressing. Changes to the portion itself belong in the dated food entry.
 
-## How we describe the product
+<p><img src="../guide/images/lunch.webp" width="420" alt="Tomatoes, cucumber and greens being served onto a plate"></p>
 
-We distinguish between what someone planned, what they recorded, and what the app estimated. We identify the published sources behind the calculations and describe the decisions abailia makes when applying them. A professional reader should be able to follow a numerical example and identify its limitations.
+[Plan a meal](../guide/nutrition.md) · [Correct an entry](../help-center/food.md#correct-a-portion) · [Keep photos and notes](../guide/moments.md)
 
-## Get in touch
+## Activities and time
 
-For product support, professional inquiries, or feedback on these materials, write to [support@abailia.com](mailto:support@abailia.com). For questions about a scientific statement, include the section and a reference so we can examine the specific point. Please use fictional examples in place of patient records.
+**Activities** lets you specify a session, its duration and start time. **Coach** can propose activities that fit the schedule. You can review the time and the entries affected before accepting a change. **My Day** brings the resulting plan and the food record into one view.
 
-[What’s New](updates.md) · [Help Center](../help-center/README.md) · [Privacy & Security](privacy.md) · [Legal and health information](legal.md) · [Scientific references](../science/references.md)
+[Schedule a session](../guide/activities.md) · [Review a suggestion](../guide/coach.md) · [Understand the day’s totals](../guide/my-day.md#read-day-summary)
+
+## What a journal can show
+
+A journal can help you discuss whether a recurring lunch was actually eaten, how a serving was measured and which dates influenced a chart. Calculated amounts depend on the entries, the selected food or activity references and the time covered. They cannot establish an individual’s measured metabolic rate or clinical nutrition needs.
+
+To review a record with someone, start with [two worked examples for professionals](../science/journal-review.md). For questions about a method, [send the section and supporting reference](../help-center/contact.md#suggest-a-scientific-correction) using sample values.
+
+## Product information and sources
+
+[Privacy controls](privacy.md) · [Privacy Policy](privacy-policy.md) · [Legal and health information](legal.md) · [Scientific references](../science/references.md)
+
+---
+
+[Product Guide](../guide/README.md) · [Help Center](../help-center/README.md) · [Contact support](../help-center/contact.md)

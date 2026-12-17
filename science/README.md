@@ -1,38 +1,43 @@
-[Home](../README.md) / Science & Methodology
+[abailia](../README.md) / Calculations and sources
 
-# Science & Methodology
+# How abailia calculates and displays estimates
 
-A reliable interpretation starts with the origin of a number. In abailia, a time can be scheduled, a portion can be reported, energy can be calculated from a food record, and expenditure can be estimated from a reference model. Each step introduces a different source of uncertainty.
+To trace a number, start with the wording immediately beside it. The same meal can belong to a schedule before it contributes to a history of logged food. The same activity can be scheduled for later while the surrounding background estimate covers only elapsed time.
 
-[Review a sample journal](journal-review.md) · [Scientific references](references.md) · [Help with estimates](../help-center/estimates.md)
+## Choose the calculation you want to check
 
-## Follow a calculation
-
-| Question | Method note |
+| Where to look | Question and example |
 | --- | --- |
-| What changes when a serving is doubled? | [Food composition, portions, and missing values](food.md) |
-| How does a half-hour of walking become an energy estimate? | [Basal expenditure and activity ratios](energy.md) |
-| Why can two percentages for carbohydrate differ? | [Macronutrients, food energy, and modeled fuel use](macronutrients.md) |
-| What does a weekly average represent if only three days qualify? | [Reviewing a journal with a client or patient](journal-review.md) |
+| **Nutrition → Food Details** | Why did changing the portion leave the value at the top unchanged? [Scale 100 g of boiled potato to 200 g](food.md#scale-the-reference-amount) |
+| **Meal Summary** | How can a drink have calories but no recorded weight? [Check whether volume can be converted to mass](food.md#why-weight-can-be-missing-when-calories-are-known) |
+| **My Day → Day Summary** | How does a 30-minute walk compare with 30 minutes of sitting? [Calculate both intervals and their difference](energy.md#worked-example) |
+| **My Day → Macronutrients** | Why does 200 g of carbohydrate appear beside 47.5%? [Follow the available carbohydrate calculation](macronutrients.md#worked-example) |
+| **Moments → Food trends** | Why do four logged dates yield a three-day average? [Check the dates included in the calculation](journal-review.md#an-incomplete-week) |
+| **My Schedule** | Did a planned and a logged lunch both count? [Compare the schedule with the consumption record](journal-review.md#a-lunch-that-appears-twice) |
 
-## Read the evidence in layers
+## Read a result before interpreting it
 
-**Reported or imported.** A person enters a portion, time, or weight, or elects to import a record. The precision of the display cannot tell you how accurately the original quantity was measured.
+<p><img src="../guide/images/screens/energy.png" width="354" alt="The selected day’s schedule shows 1,600 kcal of food and drinks, 1,450 kcal of scheduled activities and elapsed REE, and a 150 kcal surplus."></p>
 
-**Matched to a reference.** A food is linked to composition data, or an activity is mapped to a reference task. Check for differences in preparation, formulation, posture, or intensity.
+*The labels beneath the totals define the calculation. Food and activity can extend into the future. Background time stops at the present.*
 
-**Calculated.** The app scales a portion, sums entries, or estimates energy for a time interval. Check units, time coverage, missing values, and whether an estimate filled a gap.
+For this example, the arithmetic is **1,600 − 1,450 = +150 kcal**. To use it in a discussion, establish four things first.
 
-**Interpreted.** A person decides what the record means in the context of their day. A discrepancy can prompt a useful question about a missed meal, an unusual shift, or a change of routine.
+1. **What was recorded?** Open **Review day**. Check whether each meal was planned or logged and whether the activity took place for the scheduled duration.
+2. **Which source supplied the value?** Look at the preparation and portion in **Food Details**, or the task and duration in **Activities**. Distinguish a personal label from an estimate for a comparable item.
+3. **How much time is covered?** Check the selected date, time zone, background setting and the end of the most recent completed interval.
+4. **What is missing?** Identify unrecorded portions, known subtotals and dates excluded from averages. A correctly calculated subtotal can describe an incomplete record.
 
-## Boundaries of interpretation
+## Limits of interpretation
 
-- A completed schedule does not establish that every meal was eaten or every activity performed.
-- A database value describes a reference food. A label describes a product on a stated serving basis. Neither measures the composition of an individual serving.
-- Activity estimates are conditional on the selected task and person-level inputs. They cannot establish an individual’s measured resting metabolism or total daily expenditure.
-- A modeled fuel mix cannot identify substrate oxidation in a particular person. A difference between two percentage bars is not a nutrient deficiency.
-- These pages describe the calculation methods and their limits. The cited publications do not establish clinical validation of abailia or imply endorsement by their authors or institutions.
+A database describes a reference food. A prediction equation describes a population-based relationship. A fuel profile allocates an estimate across energy sources. None of these can determine an individual’s measured metabolic rate, diagnose a nutrient deficiency or establish exactly which foods supplied energy for an activity.
+
+For a consultation, [review the journal with the person who recorded it](journal-review.md). The examples use fictional records to explain calculations. They do not prescribe food intake, exercise or treatment.
 
 ## Sources and scope
 
 [Annotated bibliography](references.md) · [Health information and intended use](../about/legal.md) · [Suggest a correction](../help-center/contact.md#suggest-a-scientific-correction)
+
+---
+
+[Product Guide](../guide/README.md) · [Help Center](../help-center/README.md) · [Contact support](../help-center/contact.md)

@@ -1,46 +1,90 @@
-[Home](../README.md) / [Product Guide](README.md) / My Day
+[abailia](../README.md) / [Product Guide](README.md) / My Day
 
-# My Day
+# Find a date, review entries and read Day Summary
 
-**My Schedule** shows when things are planned or recorded. **Day Summary** combines the entries for the selected date. Before interpreting a number, check the date and the description beside the number.
+**My Day** has three places to check a record. **My Schedule** shows when it belongs on the timeline. **Review day** lets you record what happened. **Day Summary** shows what the app can calculate for that date.
+
+[Select a date](#select-a-date) · [Change a time](#work-with-the-timeline) · [Review a meal](#review-food-activity-and-sleep) · [Read the totals](#read-day-summary) · [Understand REE](#include-ree) · [Read the six bars](#macronutrients)
+
+## Select a date
+
+1. Tap **My Day** at the bottom of the screen.
+2. Tap a day in the visible week. In this view, the arrows move one day at a time. To jump to a different week, tap the month and choose a date in the calendar.
+3. Check the full date below the row of numbers and the date beneath **My Schedule**. Tap **Today** to return to the current journal day.
+
+<p><img src="images/screens/calendar.png" width="354" alt="December calendar with arrows on either side of the month, the 17th selected and Today in the lower right."></p>
+
+*Thursday, Dec 17 is selected. A dot can mark today or a date with entries. Select the date to inspect its schedule.*
+
+<p><img src="images/screens/month.png" width="354" alt="The expanded December calendar shows Previous year, Next year and arrows on each side of the month."></p>
+
+*In month view, the arrows move one month at a time. For a larger jump, tap Previous year or Next year and select a day.*
+
+The journal uses its own time zone to assign entries to dates. When traveling, compare the journal time with the time on your phone. Changing the phone’s time zone alone does not move previously recorded entries between journal dates.
 
 ## Work with the timeline
 
-- Select a date. An upcoming, unlocked meal slot with no food planned can take you to **Nutrition**. For a quick entry, press and hold an available time.
-- Use the pencil on an editable entry to correct it. To move an eligible future entry, press and hold it, then drag it to the new time. A lock indicates that time changes are restricted.
-- Expand **Night hours** to review entries outside the main daytime view. Where **Review day** is available, check the times and meal status against what actually happened.
-- For a recurring event, open the body of a complete, timed entry and choose **Repeat**. A repeat that conflicts with another entry needs attention before it can contribute to the summary.
+| What you want to do | Where to tap |
+| --- | --- |
+| Add food at a specific time | Press and hold an available time in **My Schedule**. Check the time in the entry form before saving. |
+| Fill an upcoming meal slot | Tap the empty meal slot if it is unlocked. Choose the food in **Nutrition**. |
+| Move a future entry | Press and hold the row, drag it to the new time and check the time displayed before releasing. **Time locked** indicates that this row cannot move there. |
+| Change a portion | Use the pencil on the editable entry or **Review day → Edit food entry**. [See the steps for each type of meal](../help-center/food.md#correct-a-portion). |
+| Find a late dinner or early shift | Expand **Night hours** at the beginning or end of the schedule. Check both dates for an activity that crosses midnight. |
+| Put an item on several dates | Open the body of the timed entry and choose **Repeat**. [Choose the dates and scope](../help-center/schedule.md#change-a-repeat). |
 
-The journal assigns entries to dates in its calendar time zone. An activity that crosses midnight can contribute time to two dates. A change in phone time zone alone does not move the original entries to different journal dates.
+If the screen says a meal was saved but cannot load the schedule, [recover the saved entry](../help-center/schedule.md#after-an-interrupted-save) before adding food again.
+
+## Review food, activity and sleep
+
+Scroll below the timeline and expand **Review day**. For a lunch already on the schedule, check the time and food name under **Food and drinks**. Once you have eaten it, choose **Mark as eaten**. Entries with incomplete data can offer **Log with partial data** or **Log without nutrition**.
+
+<p><img src="images/screens/logged.png" width="354" alt="The 12:30 rice bowl now reads Logged and offers Return to plan, Set meal end and Edit food entry."></p>
+
+*Logged confirms consumption. Return to plan reverses that confirmation. Edit food entry corrects the meal itself.*
+
+For a completed activity, [confirm the session](activities.md#confirm-a-completed-activity). In **Sleep**, enter the start and wake times of a finished interval. For overnight sleep, [check both dates](../help-center/schedule.md#check-sleep-across-midnight).
 
 ## Read Day Summary
 
-| Display | What it includes |
-| --- | --- |
-| **Energy in** | Food and drinks in the stated scope. A schedule can include future meals. |
-| **Known calories** | The available subtotal when some energy values are missing. |
-| **Est. energy out** | Activity estimates for the stated scope, plus eligible elapsed background intervals when included. |
-| **Energy deficit**, **Energy balance**, or **Energy surplus** | The sign of energy in minus estimated energy out for the displayed scope. |
-| **Daily energy balance target** | A separate planning reference. It is not subtracted again from the balance. |
+Start with the line below **Day Summary**. When it says **Selected day’s schedule**, planned meals and scheduled activities can already be part of the totals.
+
+<p><img src="images/screens/energy.png" width="354" alt="Selected day’s schedule with 1,600 kcal in, 1,450 kcal out, REE included and an energy surplus of 150 kcal."></p>
+
+*The difference is 1,600 minus 1,450, or +150 kcal. A positive result describes the entries and time covered by this view.*
 
 ### A midday example
 
-Suppose the schedule includes 350 kcal for breakfast, 550 kcal for lunch, and 700 kcal for a planned dinner. The schedule contains **1,600 kcal**. If only breakfast and lunch have been eaten as entered, they account for **900 kcal** so far.
+Suppose the schedule includes breakfast at 350 kcal, lunch at 550 kcal and a planned dinner at 700 kcal. Breakfast and lunch together account for **900 kcal** eaten so far. The schedule already contains **1,600 kcal**. Both numbers can be correct at the same time.
 
-If the displayed expenditure estimate is 1,450 kcal, the schedule difference is **+150 kcal**. Dinner is already on one side of the calculation, while some of the afternoon and evening may still be missing from the other. Revisit the entries and their time coverage before interpreting the sign.
+| Label | How to read it |
+| --- | --- |
+| **Energy in** | Energy from the food and drinks in the stated scope. Use **Review day** to separate logged meals from plans. |
+| **Known calories** | Only the subtotal with available values. Look for entries with missing energy before using it as a daily total. |
+| **Est. energy out** | Scheduled activity estimates plus eligible elapsed background time when **Include REE** is enabled. |
+| **Energy surplus**, **Energy balance** or **Energy deficit** | The result of subtracting estimated energy out from energy in. The sign can change as the day progresses. |
+| **Daily energy balance target** | A planning reference shown separately. Do not subtract it a second time. |
+
+A day with missing data can show a subtotal while the comparison remains unavailable. [Find the missing input](../help-center/estimates.md#energy-balance-is-unavailable).
 
 ## Include REE
 
-With **Include REE** on, abailia adds estimates for eligible time that has already elapsed outside the scheduled activity intervals. This can include sleep, quiet rest, and modeled everyday routines. Switching it off leaves the activity estimates in view. It does not delete a meal or an activity.
+The **Include REE** checkbox sits above **My Schedule**. REE stands for resting energy expenditure. In abailia, the option adds estimates for eligible elapsed time outside scheduled activity intervals, including modeled sleep, quiet rest and everyday routines.
 
-A future date has no elapsed background time. For earlier dates, read the scope saved with that day. A closed date can preserve information recorded under earlier settings.
+If you turn it off, activity estimates remain. The switch leaves food and activity entries in place. A future day has no elapsed background time. For an earlier date marked **Closed day**, check the saved scope before comparing it with today.
 
 ## Macronutrients
 
-Look under **Share of energy** for Carbs, Fat, and Protein. Each has a food side and an estimated expenditure side. A track can remain empty if the app lacks the data needed for a percentage. Check which side has a value before comparing the two.
+<p><img src="images/screens/macros.png" width="354" alt="Three macronutrient rows each have two bars. Food shows 47.5% carbs, 31.5% fat and 21% protein. The activity and REE side shows 40%, 50% and 10%."></p>
 
-[Read the six tracks](../science/macronutrients.md) · [Troubleshoot an estimate](../help-center/estimates.md) · [Manage repeats](../help-center/schedule.md#change-a-repeat)
+*Read down one column to see its energy distribution. Each column has its own total.*
 
-## Sources
+The left column describes the food in scope. The right column estimates the mix of fuels associated with activity and any included background time. The difference between two bars does not tell you how much of an individual food remains to be used. [Check a missing percentage](../help-center/estimates.md#an-empty-macronutrient-track).
 
-[Energy expenditure methods](../science/energy.md) · [Scientific references](../science/references.md)
+## Methods and examples
+
+[Energy and time coverage](../science/energy.md) · [Macronutrient calculations](../science/macronutrients.md) · [Review a journal across several days](../science/journal-review.md)
+
+---
+
+[All guides](README.md) · [Help Center](../help-center/README.md) · [Contact support](../help-center/contact.md)

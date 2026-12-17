@@ -1,4 +1,4 @@
-[Home](../README.md) / [About abailia](README.md) / Legal and health information
+[abailia](../README.md) / [About abailia](README.md) / Legal and health information
 
 # Legal and health information
 
@@ -10,18 +10,31 @@ Food composition, portion calculations, energy expenditure, and fuel distributio
 
 The examples in this guide illustrate calculations and workflows. Their quantities, schedules, and energy values are not personal recommendations. References to public institutions and studies explain the scientific context. They do not imply endorsement of abailia.
 
+## Interpret the examples in this guide
+
+The screenshots use demonstration records. A day’s schedule may include food planned for later. A chart may exclude dates with missing information. A modeled activity estimate cannot establish how much energy an individual expended. Review [the calculation and its limits](../science/README.md) before drawing conclusions from a displayed value.
+
 ## Privacy and account requests
 
-The [Privacy Policy](privacy-policy.md) explains how the mobile app handles information, including account access, local storage, optional imports, sharing, and deletion. See [account deletion instructions](../help-center/account.md#delete-an-account) or email [support@abailia.com](mailto:support@abailia.com?subject=Privacy%20request) for assistance.
+The [Privacy Policy](privacy-policy.md) describes the mobile app’s account access, device storage, optional imports, sharing and deletion. The following resources address specific requests.
+
+- [Review data and sharing controls](privacy.md)
+- [Sign out while keeping the local journal](../help-center/account.md#sign-out)
+- [Request permanent account deletion](../help-center/account.md#delete-an-account)
+- [Email a privacy question](mailto:support@abailia.com?subject=Privacy%20request)
 
 ## Terms and purchases
 
-Review the terms presented with your installation or purchase for the conditions that apply to it. If a purchase was made through Apple or Google Play, the receipt identifies the billing provider. See [store billing and refund instructions](../help-center/billing.md). For a question about the terms applicable to your version of abailia, [contact us](mailto:support@abailia.com?subject=Terms%20of%20use).
+Review the terms presented with your installation or purchase for the conditions that apply to it. If a purchase was made through Apple or Google Play, the receipt identifies the billing provider. [Check the subscription or request a refund](../help-center/billing.md). For questions about the terms applicable to your version, [contact abailia](mailto:support@abailia.com?subject=Terms%20of%20use).
 
 ## This public portal
 
-GitHub hosts these pages. Keep personal information, patient data, and account questions out of public contributions. The mobile app’s Privacy Policy describes the app. GitHub and other linked services maintain their own policies.
+GitHub hosts these public pages. Keep personal information, patient data and account questions out of public contributions. The mobile app’s Privacy Policy describes the app. GitHub and other linked services maintain their own policies.
 
 ## References
 
-[Scientific methods and limitations](../science/README.md) · [Scientific references](../science/references.md) · [GitHub General Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
+[Scientific methods and limitations](../science/README.md) · [Annotated references](../science/references.md) · [GitHub General Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
+
+---
+
+[Product Guide](../guide/README.md) · [Help Center](../help-center/README.md) · [Contact support](../help-center/contact.md)

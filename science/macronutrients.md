@@ -1,58 +1,81 @@
-[Home](../README.md) / [Science & Methodology](README.md) / Macronutrients
+[abailia](../README.md) / [Calculations and sources](README.md) / Macronutrients
 
-# Three meanings of a percentage
+# Read the six macronutrient bars in My Day
 
-A 25% segment of a plate, a 25% contribution to food energy, and a 25% share of estimated fuel use describe different quantities. Start by identifying what counts as 100%.
+Go to **My Day → Day Summary → Macronutrients → Share of energy**. Read each column from top to bottom. Carbs, fat and protein divide the energy in that column into three shares. The horizontal pairs let you compare two distributions.
 
-| View | What counts as 100%? |
+<p><img src="../guide/images/screens/macros.png" width="354" alt="The food column shows 47.5%, 31.5% and 21.0%. The expenditure column shows 40.0%, 50.0% and 10.0%."></p>
+
+*Both columns total 100%. The two carbohydrate bars describe different totals, so there is no reason for them to match or add to 100%.*
+
+[Food calculation](#food-energy-shares) · [Worked example](#worked-example) · [Missing percentages](#when-an-amount-has-no-percentage) · [Estimated fuel use](#estimated-fuel-use)
+
+## Three different percentages
+
+| Where the percentage appears | What represents 100% |
 | --- | --- |
-| Plate guide | The area of the visual food-group guide |
-| My Day · Food | Calculated energy from available carbohydrate, fat, and protein in qualifying food entries |
-| My Day · Estimated expenditure | Energy allocated across three fuels by the reference profiles for included intervals |
+| **Nutrition → Plate guide** | The illustrated plate area allocated to food groups |
+| **My Day → Food** | Calculated energy from available carbohydrate, fat and protein in the food entries included in this view |
+| **My Day → Scheduled activities & elapsed REE** | Estimated energy distributed across three fuels by reference profiles for the included intervals |
 
-## Read the six tracks
+<p><img src="../guide/images/screens/guide.png" width="354" alt="The Plate guide divides a visual plate into 50% vegetables, 25% carbohydrate foods and 25% protein foods."></p>
 
-In **My Day → Day Summary → Macronutrients → Share of energy**, each row corresponds to one macronutrient. Read the food column vertically to see the food distribution. Read the expenditure column vertically to see the estimated fuel distribution. The expenditure heading identifies whether elapsed background estimates are included.
-
-A complete column totals 100%, subject to display rounding. The two values in a row do not need to add up to 100% or match each other. Empty tracks can mean no entries, missing nutrient information, or no positive energy total from which to calculate a share.
+*A food in the protein quarter can also supply fat. A quarter of the plate does not imply a quarter of the calories.*
 
 ## Food energy shares
 
-For this chart, abailia applies 4 kcal/g to **available carbohydrate**, 9 kcal/g to fat, and 4 kcal/g to protein. It divides each contribution by the sum of these three contributions.
+For this chart, abailia uses **4 kcal/g of available carbohydrate**, **9 kcal/g of fat** and **4 kcal/g of protein**. Each percentage is the component’s energy divided by the sum of all three contributions, multiplied by 100.
 
-Where a compatible source reports total carbohydrate by difference and supplies usable fiber data, the app can subtract fiber for this calculation. If the source already reports available carbohydrate, fiber must not be subtracted again. A total-carbohydrate figure on its own may be insufficient. The original recorded amounts are retained.
+For a compatible source that reports carbohydrate by difference and provides suitable fiber data, the app can subtract fiber to estimate available carbohydrate. If the source already reports available carbohydrate, subtracting fiber again would understate the result. The original recorded amount is retained.
 
 ### Worked example
 
-Suppose a food record reports 60 g of carbohydrate by difference, including 10 g of fiber, plus 20 g of fat and 30 g of protein. Assume the source supports this calculation.
+The first screenshot shows 200 g of carbohydrate alongside a 47.5% food share. Suppose the source supports subtraction of 10 g of fiber from those 200 g. The chart uses **190 g** of available carbohydrate. The other recorded amounts are 56 g of fat and 84 g of protein.
 
-| Component | Amount used | Energy contribution | Share |
-| --- | --- | --- | --- |
-| Available carbohydrate | 60 − 10 = 50 g | 50 × 4 = 200 kcal | 40% |
-| Fat | 20 g | 20 × 9 = 180 kcal | 36% |
-| Protein | 30 g | 30 × 4 = 120 kcal | 24% |
-| **Total for this chart** | | **500 kcal** | **100%** |
+| Nutrient | Energy calculation | Share |
+| --- | --- | --- |
+| Available carbs | (200 − 10) × 4 = 760 kcal | 760 ÷ 1,600 = **47.5%** |
+| Fat | 56 × 9 = 504 kcal | 504 ÷ 1,600 = **31.5%** |
+| Protein | 84 × 4 = 336 kcal | 336 ÷ 1,600 = **21.0%** |
+| **Total** | 760 + 504 + 336 = **1,600 kcal** | **100%** |
 
-A carbohydrate amount of 60 g can therefore appear beside a percentage calculated using 50 g. This convention is specific to the chart. Do not use it to determine medication doses.
+Using 200 g directly in the calculation would give a different total and change all three percentages. Use this explanation to read the chart. Do not use these figures to calculate medication doses.
+
+## When an amount has no percentage
+
+<p><img src="../guide/images/screens/empty.png" width="354" alt="Food amounts remain visible, but the food percentage for each nutrient is a dash. Text explains that carbohydrate details are missing."></p>
+
+*A missing carbohydrate basis prevents the app from establishing the combined food energy used for all three shares.*
+
+The right-hand column has its own inputs. It can remain complete when food is missing, or be unavailable when the food column is complete. A percentage also needs a positive total. [Check which input is missing](../help-center/estimates.md#an-empty-macronutrient-track).
 
 ## Why the calorie figures can differ
 
-The food record can supply an energy value independently of these three components. Food-specific factors, fiber, other energy sources, and label rounding can all affect the comparison. The macro chart does not overwrite the recorded food energy.
+The energy value on a food record can come from the source independently of the chart. Food-specific factors, fiber, other sources of energy and label rounding can all change the relationship. The agreement with the 1,600 kcal schedule in this example is incidental.
 
-There is a second distinction within abailia. **Moments** uses the recorded carbohydrate, fat, and protein amounts for its calorie breakdown of logged meals. **My Day** uses available carbohydrate for its food share and can include planned meals. Check both the carbohydrate basis and the set of meals before comparing charts.
+**Moments** uses recorded carbohydrate, fat and protein amounts for its breakdown of logged meals. **My Day** uses available carbohydrate for its food percentage and can include plans. To compare the views, first match the meals and then check the carbohydrate basis.
 
 ## Estimated fuel use
 
-On the expenditure side, the app uses a reference distribution for each eligible interval. It weights that distribution by the interval’s estimated energy.
+The right-hand column assigns an illustrative fuel distribution to each eligible interval and weights it by the interval’s estimated energy. Consider two intervals.
 
-For example, suppose two intervals contribute 120 and 60 kcal, with illustrative carbohydrate shares of 60% and 30%. The combined carbohydrate contribution is 72 + 18 = 90 kcal. The combined share is **90 ÷ 180 = 50%**. Taking the simple mean of the two percentages would give 45% and would give the smaller interval too much weight.
+| Interval | Energy and carbohydrate share | Carb energy |
+| --- | --- | --- |
+| A | 120 kcal × 60% | 72 kcal |
+| B | 60 kcal × 30% | 18 kcal |
 
-A reference distribution cannot establish how much fat a person oxidized during exercise or how much carbohydrate came from a particular meal. Even laboratory estimates of substrate oxidation require physiological measurements and assumptions. The difference between the two columns is not a recommendation to eat or exercise more.
+Together the intervals contribute 90 kcal from carbohydrate out of 180 kcal, or **50%**. Averaging 60% and 30% directly would give 45% and give too much weight to the smaller interval.
 
-[Why a percentage may be blank](../help-center/estimates.md#an-empty-macronutrient-track) · [How intervals are estimated](energy.md)
+The reference profiles cannot identify how much fat a person oxidized or which meal supplied the energy for a walk. A difference between columns cannot establish a deficiency or determine what someone should eat next.
+
+[How an activity interval is estimated](energy.md) · [Review the scope of a day](journal-review.md)
 
 ## Sources
 
 - FAO. [Food energy conversion factors, chapter 3](https://www.fao.org/4/Y5022E/y5022e04.htm). General and food-specific factors.
 - Simonson and DeFronzo. [Indirect calorimetry and its interpretation](https://pubmed.ncbi.nlm.nih.gov/2180312/). Physiological measurement and limitations.
 - [Full references and the scope of each source](references.md)
+
+---
+
+[Product Guide](../guide/README.md) · [Help Center](../help-center/README.md) · [Contact support](../help-center/contact.md)

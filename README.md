@@ -5,44 +5,52 @@
   </picture>
 </p>
 
-<p align="center"><strong>Product guide and Help Center</strong><br>Nutrition, activity, and rest in the context of a day</p>
+# abailia Support
 
-[**Product Guide**](guide/README.md) · [**Science & Methodology**](science/README.md) · [**Help Center**](help-center/README.md) · [**Contact Us**](help-center/contact.md)
+abailia is a personal journal for iPhone and Android. You can schedule a meal, record what you ate, and see how food, activities and rest contribute to the estimates for a particular day.
 
-# A day with abailia
+[**Set up the app**](help-center/getting-started.md) · [**Product Guide**](guide/README.md) · [**Help Center**](help-center/README.md) · [**Calculations and sources**](science/README.md) · [**Contact support**](help-center/contact.md)
 
-abailia brings meals, movement, work, and rest together on one timeline for iPhone and Android. You can plan a meal, record what you ate, fit a walk around your appointments, and revisit the day with photos and notes.
+<p><img src="guide/images/screens/navigation.png" width="412" alt="Bottom navigation in abailia with My Day selected, followed by Nutrition, Activities, Coach and Moments"></p>
 
-A lunch you schedule for 12:30 pm can appear in your day’s energy total before you take the first bite. If you are reviewing a food record with someone, start with a simple question. **Which entries were plans, and which describe what happened?**
+*Start in My Day to select a date. [See where to find the calendar, Guide and Settings](#find-your-way-around-my-day).*
 
-[Walk through a sample day](guide/README.md) · [Review a journal with a client or patient](science/journal-review.md)
+## What would you like to do?
 
-## Find what you need
-
-| I want to… | Start here |
+| Task | Instructions |
 | --- | --- |
-| Set up the app or sign in | [Getting started](help-center/getting-started.md) · [Sign-in help](help-center/account.md) |
-| Build a meal or check a serving | [Nutrition](guide/nutrition.md) · [Portions and labels](help-center/food.md) |
-| Plan a walk or a period of focused work | [Activities and Coach](guide/activities.md) |
-| Understand an energy balance or a blank percentage | [My Day](guide/my-day.md) · [Reading the numbers](help-center/estimates.md) |
-| Keep a meal photo private or share selected details | [Moments](guide/moments.md) |
-| Check the evidence behind an estimate | [Methods](science/README.md) · [Scientific references](science/references.md) |
-| Manage health imports, privacy, or account deletion | [Connected health](help-center/health.md) · [Privacy & Security](about/privacy.md) · [Delete an account](help-center/account.md#delete-an-account) |
+| Record food or a drink | [Log an item now](guide/quick-add.md#log-a-shortcut-at-the-current-time) · [Choose a different time](guide/quick-add.md#choose-a-meal-and-time) · [Enter a food manually](guide/quick-add.md#enter-a-food-manually) |
+| Prepare a meal in advance | [Build a plate](guide/nutrition.md#build-a-meal) · [Schedule it](guide/nutrition.md#plan-a-meal-for-later) · [Keep a recipe](guide/nutrition.md#save-a-recipe) |
+| Correct a journal entry | [Find a missing meal](help-center/schedule.md#find-a-meal) · [Change a portion](help-center/food.md#correct-a-portion) · [Mark a meal as eaten](help-center/schedule.md#mark-a-meal-as-eaten) |
+| Organize the day | [Schedule an activity](guide/activities.md) · [Review Coach suggestions](guide/coach.md) · [Repeat an entry](help-center/schedule.md#change-a-repeat) · [Record sleep](help-center/schedule.md#check-sleep-across-midnight) |
+| Keep a photo journal | [Add photos and notes](guide/moments.md) · [Share only a photo](guide/moments.md#share-only-the-photo) · [Read food trends](guide/moments.md#read-food-trends) |
+| Understand a number | [Read Day Summary](guide/my-day.md#read-day-summary) · [Explain missing percentages](help-center/estimates.md#an-empty-macronutrient-track) · [Review a journal with a client](science/journal-review.md) |
 
-## For nutrition and health professionals
+## Find your way around My Day
 
-Three questions help establish what a journal can tell you.
+Start with the **date** above **My Schedule**. Tap **Today** to return to the current journal date. Use the tabs along the bottom to switch sections. The book in the upper right opens the guide for the current screen. The sliders beside it open **Settings**.
 
-1. **What was recorded?** Check the food description, preparation, portion, and whether an entry was planned or logged. [Trace a portion to its source](science/food.md).
-2. **Which minutes are included?** Scheduled activities can extend beyond the present, while the background estimate covers elapsed time only. [Follow a 30-minute calculation](science/energy.md).
-3. **What is the denominator?** A plate sector, a food energy share, and a modeled fuel share answer different questions. [Compare the three](science/macronutrients.md).
+<p><img src="guide/images/screens/home.png" width="320" alt="My Day with the book and settings controls at the top, Thursday the 17th selected, My Schedule and five tabs."></p>
 
-abailia supports personal planning and discussion. Its estimates cannot establish a diagnosis, determine an individual’s nutrient requirements, or measure metabolic fuel use.
+*The highlighted date determines which schedule you are viewing. Check it again when you return from entering a meal.*
 
-## About and support
+**Already planned lunch?** Open **My Day**, scroll to **Review day**, and find lunch under **Food and drinks**. Once the meal time arrives, you can [confirm the existing entry](help-center/schedule.md#mark-a-meal-as-eaten). Adding lunch again can count it twice in the schedule.
 
-[About abailia](about/README.md) · [What’s New](about/updates.md) · [Privacy Policy](about/privacy-policy.md) · [Legal and health information](about/legal.md) · [Official website](https://www.abailia.com/)
+## Get help with a problem
 
-For help, email [support@abailia.com](mailto:support@abailia.com) or open **Settings → Contact support**. This site is public. Keep health records, patient information, account details, and verification codes off GitHub.
+- [The verification code hasn’t arrived](help-center/account.md#no-verification-code)
+- [A meal was saved but the schedule won’t load](help-center/schedule.md#after-an-interrupted-save)
+- [My calorie total includes dinner before I’ve eaten it](help-center/estimates.md#my-total-includes-a-future-meal)
+- [A health record is missing](help-center/health.md#find-a-missing-record)
+- [I changed phones and my journal is empty](help-center/account.md#changing-phones)
+- [I need help with a store charge](help-center/billing.md)
 
-[Help Center](help-center/README.md) · [Report a problem](help-center/contact.md#report-a-problem) · [Sources and further reading](science/references.md)
+For individual help, use **Settings → Contact support** or email [support@abailia.com](mailto:support@abailia.com). This repository is public. Keep personal records and sign-in details out of GitHub issues and comments.
+
+## About these instructions
+
+The examples use the English interface of abailia 0.1.26 (build 148). Screenshots show app components in a test environment with sample data. Some show just the controls used in a step. Spacing, units and system dialogs can vary by device.
+
+[About abailia](about/README.md) · [What’s new](about/updates.md) · [Privacy controls](about/privacy.md) · [Privacy Policy](about/privacy-policy.md) · [Delete an account](help-center/account.md#delete-an-account) · [Legal and health information](about/legal.md) · [Official website](https://www.abailia.com/)
+
+[Calculation methods](science/README.md) · [Scientific and product references](science/references.md)

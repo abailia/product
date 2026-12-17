@@ -1,37 +1,63 @@
-[Home](../README.md) / [Product Guide](README.md) / Activities and Coach
+[abailia](../README.md) / [Product Guide](README.md) / Activities
 
-# Activities and Coach
+# Schedule a walk, workout or work session
 
-Use **Activities** when you know what you want to do. Open **Coach** when you want to see options that fit the time available.
+Use **Activities** to add a session with a specific duration and start time. If you want suggestions based on the time available, [open Coach](coach.md). For an activity that is already on your schedule, [confirm it after it ends](#confirm-a-completed-activity).
 
 ## Schedule an activity
 
-1. In **Activities**, choose **Open activity builder** or resume your draft.
-2. Under **Your Activity**, select **Physical** or **Intellectual**. Narrow the list with the filters that describe your task. For movement, consider body position, motion, and intensity. For intellectual activities, check **Body Position**, **Task Type**, and **Work Format**.
-3. Choose a duration or enter minutes with **Custom**. Select the closest match.
-4. Open **Review Schedule**. Verify the activity name, date, start time, and duration. Choose **Confirm & Add** to put it on the timeline.
-5. After the activity, check **My Day → Review day**. For an eligible activity that has ended, use **Confirm activity** if the entry reflects what happened.
+1. Select the intended date in **My Day**. Under **Day Summary**, tap **Add activity**. Check **Plan for** when **Activities** opens.
+2. In **Activity Builder**, tap **Open activity builder**. **Resume activity builder** opens an unfinished selection. Verify the activity and duration when you resume.
 
-Use **Activity Management** to browse and save activities for reuse or create a personal entry. Saving a favorite and scheduling a particular session are separate actions.
+<p><img src="images/screens/activities.png" width="354" alt="Activities screen showing a date, Open activity builder in the upper card and Open Activity Management in the lower card."></p>
 
-## Describe the time accurately
+*Use the upper card to plan a session. Activity Management is where you browse and organize reusable activities.*
 
-**A walk with a break.** If a 40-minute outing included a 15-minute seated break, a 40-minute walking entry would overstate walking time. Record the walking intervals as accurately as the schedule allows.
+3. Tap the activity type under **Your Activity**. Choose **Physical Activity** for movement or **Intellectual Activity** for work and study.
+4. Select the characteristics that describe the session. For a walk, select **Walking** under **Body Position & Motion**, then choose the duration. For a different duration, tap **Custom**, enter **Minutes** and tap **Set Duration**.
+5. In **Matching activities**, select the closest description. For a longer list, tap **Show more matches**. If the list is empty, tap **Clear filters** and choose a broader category, or tap **Search Activity Catalog**. Verify the activity name before opening **Review Schedule**.
 
-**A call during a walk.** One half-hour can involve both movement and concentrated work. Describe the physical effort as accurately as possible and avoid counting the same half-hour twice. A label for intellectual work cannot measure energy use by the brain or quantify mental fatigue.
+<p><img src="images/screens/motion.png" width="354" alt="The activity builder with Walking selected, a planned time of 30 minutes in the center and filters for body focus and activity group."></p>
 
-**A desk session.** Select the task and context that best describe the interval. Two tasks can have similar energy estimates even if one feels much more demanding.
+*Walking still has several matches. Use Body Focus or Activity Group to narrow them, or leave a filter on Any to keep the wider list.*
 
-## Review a suggestion
+### Set the date and start time
 
-Coach considers available time and the schedule. Work hours and local weather can affect which ideas appear. If a proposed change shows a comparison, check the time, duration, and affected entries before choosing **Apply to My Schedule**. If the schedule changes, return to the current recommendations.
+1. In **Review Schedule**, check **Activity name**. Tap the date to choose another day.
+2. Enter **Start time**. On a 12-hour display, check **AM** or **PM**. Enter a whole number in **Duration (minutes)**.
+3. Read the end time and time zone. For a 4 p.m. start and 30 minutes, the end should be 4:30 p.m.
+4. Tap **Confirm & Add**. When the action reads **Added**, close the dialog and check the date in **My Schedule**.
 
-The **Estimated fuel mix** comparison uses reference profiles. It cannot tell which foods supplied energy during a specific activity. There is no need to match the carbohydrate or fat share of a meal to the corresponding share of an activity.
+<p><img src="images/screens/appointment.png" width="354" alt="Review fields for Walk the dog on December 17 at 4 PM for 30 minutes, with Confirm and Add above Save to My Activities."></p>
 
-Coach compares explicit schedule entries. **My Day** can also include estimated background energy. Check **Include REE** before comparing these views.
+*Confirm & Add reserves the time. Save to My Activities keeps the configuration for reuse.*
 
-[Resolve a time conflict](../help-center/schedule.md#resolve-a-conflict) · [Troubleshoot Coach](../help-center/estimates.md#coach-and-my-day-differ)
+If the time has passed or another activity occupies any part of it, [resolve the schedule conflict](../help-center/schedule.md#resolve-a-conflict). A 30-minute entry needs a full 30-minute opening.
 
-## Sources
+## Choose an activity for work or study
 
-[How activity energy is estimated](../science/energy.md) · [How to interpret fuel profiles](../science/macronutrients.md#estimated-fuel-use) · [Scientific references](../science/references.md)
+In **Intellectual Activity**, use **Body Position**, **Task Type** and **Work Format**. For a seated video meeting, choose the seated position and the closest meeting format. Confirm the actual duration before saving. A label for demanding work cannot quantify mental fatigue.
+
+If you take a call while walking, select the description that best represents the physical effort for those minutes. Avoid scheduling a second session over the same interval. For a walk interrupted by a long seated break, record the separate walking periods where the schedule allows.
+
+## Confirm a completed activity
+
+In **My Day**, select the date and expand **Review day → Activities**. Find the session by start time. For a completed, eligible one-time session, tap **Confirm activity**. If you confirmed it by mistake, use **Undo confirmation** when available.
+
+<p><img src="images/screens/confirm.png" width="354" alt="Review day shows Walking slowly at 13:00 with Planned activity, Confirm activity and Review activities."></p>
+
+*Confirm activity changes the status of this session. Review activities opens the activity section.*
+
+If confirmation is missing, check whether the session has ended and whether it belongs to a repeat. A planned session can already appear in the schedule calculation. Adding a copy to indicate completion can duplicate the time.
+
+## Keep an activity for later
+
+Choose **Save to My Activities** in the review dialog. To keep a modified preset separately, use **Save as New Activity**. Open **Activities → Open Activity Management** to locate it. When you want a session on a particular date, check the schedule details and use **Confirm & Add**.
+
+## Related instructions and sources
+
+[Review Coach suggestions](coach.md) · [Manage a repeating activity](../help-center/schedule.md#change-a-repeat) · [How activity energy is estimated](../science/energy.md#worked-example) · [Reference fuel profiles](../science/macronutrients.md#estimated-fuel-use)
+
+---
+
+[All guides](README.md) · [Help Center](../help-center/README.md) · [Contact support](../help-center/contact.md)

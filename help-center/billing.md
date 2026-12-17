@@ -1,29 +1,50 @@
-[Home](../README.md) / [Help Center](README.md) / Billing
+[abailia](../README.md) / [Help Center](README.md) / Store billing
 
-# Check a store charge or subscription
+# Check a charge, stop renewal or request a refund
 
-Use this guide if you have a receipt or subscription listed by Apple or Google Play. Availability and purchase options can vary. Check the terms shown by the store for the specific transaction.
+Use these steps if you have a receipt or a subscription listed by Apple or Google Play. The receipt tells you which store processed the transaction. Purchase options and terms depend on the listing and the account that made the purchase.
 
 ## Identify the purchase
 
-Check the merchant, product, purchase date, and account on your receipt. The email you use to sign in to abailia may differ from your store account. If a subscription is missing, verify the store account before taking another action.
+1. Find the store receipt and check the product, transaction date, amount and account.
+2. Verify which Apple Account or Google Account made the purchase. If you use more than one, check each store account before making another purchase.
+3. If you need to compare it with the account you use for your journal, open **abailia → Settings → Account** and read **Verified email**. The email addresses can be different.
+
+<p><img src="../guide/images/screens/account.png" width="354" alt="The abailia Account screen shows the verified journal email and the Sign out and Delete account controls."></p>
+
+*This screen identifies your abailia account. To check a renewal, open the store that issued your receipt.*
+
+If there is no matching store record, check the merchant on the statement before taking further action. An abailia sign-in email alone cannot identify a payment.
 
 ## Manage renewal
 
-| If the receipt came from… | Where to look |
-| --- | --- |
-| Apple | On iPhone, open **Settings → your name → Subscriptions**. Select the subscription and review its status. Choose **Cancel Subscription** if you want to stop renewal and that option is available. |
-| Google Play | Open **Google Play → profile icon → Payments & subscriptions → Subscriptions**. Select the subscription and choose **Cancel subscription** if appropriate. Follow the confirmation steps. |
+### If Apple issued the receipt
 
-Check the resulting renewal or expiration date. Manage renewal through the billing provider even if you have signed out, removed the app, or requested account deletion.
+1. Open the iPhone **Settings** app and tap your name.
+2. Tap **Subscriptions**, then select the subscription listed on the receipt.
+3. Review the renewal or expiration information. To end renewal, tap **Cancel Subscription** if available and follow the prompts.
+4. Return to the subscription and check its status. If you see an expiration date and no cancel button, check Apple’s guidance below before attempting another cancellation.
+
+### If Google Play issued the receipt
+
+1. Open **Google Play** and tap the profile icon. Check that you are using the account on the receipt.
+2. Open **Payments & subscriptions → Subscriptions** and select the relevant subscription.
+3. Choose **Cancel subscription** to stop renewal and complete the confirmation steps.
+4. Reopen the subscription and check the date and status displayed by Google Play.
+
+**Check the subscription directly in the store** even if you signed out, uninstalled abailia or requested account deletion. An action in the journal does not confirm that recurring billing ended.
 
 ## Request a refund
 
-Cancellation and a refund request are separate actions. Use the refund process of the provider on your receipt. Eligibility and timing depend on that provider’s review and applicable rules.
+Stopping a renewal and requesting reimbursement for a prior charge are separate steps. Use the refund link for the store on the receipt below. Select the specific purchase and follow that store’s process. The provider determines eligibility and timing.
 
-If you need help identifying an app issue, email [support@abailia.com](mailto:support@abailia.com). Send the platform and a description of the problem. Leave out receipts, card numbers, store passwords, and verification codes.
+For a problem using the app, [contact abailia support](contact.md) with the platform, app version and what happened. Keep receipts, financial details, passwords and verification codes out of public posts and support screenshots.
 
 ## Official store instructions
 
-- Apple Support · [Cancel a subscription](https://support.apple.com/en-us/118428) · [Request a refund](https://support.apple.com/en-us/118223)
-- Google Play Help · [Manage a subscription](https://support.google.com/googleplay/answer/7018481?hl=en) · [Refund policies and requests](https://support.google.com/googleplay/answer/2479637?hl=en)
+- **Apple Support** — [Cancel a subscription](https://support.apple.com/en-us/118428) and [request a refund](https://support.apple.com/en-us/118223).
+- **Google Play Help** — [Manage a Google Play subscription](https://support.google.com/googleplay/answer/7018481?hl=en) and [review refund policies and submit a request](https://support.google.com/googleplay/answer/2479637?hl=en).
+
+---
+
+[All help topics](README.md) · [Product Guide](../guide/README.md) · [Contact support](../help-center/contact.md)

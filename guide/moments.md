@@ -1,37 +1,85 @@
-[Home](../README.md) / [Product Guide](README.md) / Moments
+[abailia](../README.md) / [Product Guide](README.md) / Moments
 
-# Moments
+# Keep a meal photo journal and review food trends
 
-A photo can prompt a useful follow-up question. Was the dressing already on the salad? Was the second bowl shared? Use **Moments** to preserve that context alongside the meal.
+Open **Moments** to find a meal by date, add photos or review food you logged over time. A photo and a private note belong to an existing meal. To change what you ate or how much, [edit the food entry](../help-center/food.md#correct-a-portion) in **My Day**.
 
-## Find a meal and add photos
+[Add photos](#add-a-meal-photo) · [Pin a meal](#find-a-meal-again) · [Save a private note](#save-a-private-note) · [Share a photo](#share-only-the-photo) · [Read trends](#read-food-trends)
 
-1. Choose the date. Dots mark days with scheduled or logged meals. Tap the month to explore other dates.
-2. Open a meal. Check whether it was planned or logged.
-3. Choose **Camera** or **Add photos**. You can keep up to ten personal photos per meal. Your first photo replaces any sample image on the card.
-4. Select a photo and choose **Set as cover** if you want it to represent the meal. Use **Remove photo** to free a slot.
-5. Write a **Private note** and select **Save note**. For example, “Shared the entrée. Ate about half and took the rest home.”
+## Add a meal photo
 
-Tap **Pin** to find the meal under **Pinned**, even when viewing another date. Use **Unpin** to remove it from that list. To correct ingredients or portions, return to the editable meal in **My Day**. A photo or note does not change the meal’s nutrient values.
+1. Open **Moments**. Choose a date in the week or tap the month to open the calendar. Dots indicate dates with meals.
+2. Find your meal by time and name. Use **List view** to scan several entries or **Photo view** to see their covers. Tap the meal to open it. If you are already in **My Schedule**, the camera icon beside the meal opens its entry in Moments.
 
-## Share only what you intend
+<p><img src="images/screens/moments.png" width="320" alt="Moments for Thursday, December 17. Pinned is at the top right and a logged Garden salad appears at 12:30 PM."></p>
 
-Select the photo and tap **Share**. In **Share preview**, choose the details under **Add to image**. Turn off all options for a photo alone. A **Public comment** is separate from your private note.
+*The date selects the meals shown below it. The calorie line above the cards refers to logged food.*
 
-Check the whole image, including visible names, faces, locations, and reflections. Choose **Share image** to select a destination or **Download PNG** to save a copy. A copy outside abailia remains under the control of the receiving app or photo library.
+3. Tap **Camera** to take a picture or **Add photos** to choose existing images. The first personal image replaces the sample illustration on the card.
+4. Tap a thumbnail to inspect it. Use **Set as cover** if you want that image to appear on the meal card. **Cover photo** identifies the current cover.
+5. To replace an image, add its replacement, select the new cover and check the result before removing the old image. If the meal already has ten personal photos, keep a copy of any image you need before using **Remove photo**.
+
+<p><img src="images/screens/photos.png" width="354" alt="Garden salad detail with Pin beside Share, a selected cover image, one of ten photo slots used, Camera and Add photos."></p>
+
+*The photo count belongs to this meal. Tap a thumbnail before changing the cover or removing an image.*
+
+## Find a meal again
+
+Tap **Pin** to the left of **Share**. Return to **Moments → Pinned** to find it while viewing another date. Open the meal and tap **Unpin** to remove it from that list. The original entry remains on its journal date.
+
+## Save a private note
+
+Below the meal overview, enter up to 1,000 characters in **Private note** and tap **Save note**. Reopen the meal to check that your note appears. Use **Delete note** to remove a saved note. If the note describes a portion change, update the journal entry separately.
+
+<p><img src="images/screens/note.png" width="354" alt="A private note reads Dressing on the side. I used about half. Save note appears directly below."></p>
+
+*A note can help you remember why you changed a portion. It has no effect on the nutrition calculation.*
+
+## Share only the photo
+
+1. Open the meal, choose the photo and tap **Share**.
+2. In **Share preview**, check which thumbnail is selected. Under **Add to image**, turn off every option.
+3. Inspect the complete image. Text, faces, locations or reflections visible in the photograph remain visible after the optional details are turned off.
+4. Tap **Share image** to choose a destination or **Download PNG** to save a copy. Wait for the preview to finish rendering before sending it.
+
+<p><img src="images/screens/share.png" width="354" alt="Share preview with Meal name, Comment, What’s in it, Calories and Date and time all unselected."></p>
+
+*For a photo alone, leave each option unselected. The selected thumbnail determines which photo is exported.*
+
+### Include selected details
+
+| Option | What to review before sharing |
+| --- | --- |
+| **Meal name** | Check the title for names or personal details. |
+| **Comment** | Write a separate **Public comment** of up to 210 characters. A saved private note stays in the journal. |
+| **What’s in it?** | Check the available ingredient list. A dish name alone may have no ingredient breakdown. |
+| **Calories** | Review the logged meal’s known energy and any macronutrient information included in the preview. |
+| **Date & time** | Confirm that you want to include the meal time and date. |
+
+The final preview shows which details will leave the app. Copies already saved or sent outside abailia remain with the destination. [Troubleshoot sharing](../help-center/moments.md#share-only-the-photo).
 
 ## Read Food trends
 
-Choose **Calories** or **Carbs, fat & protein**, then **Days**, **Weeks**, or **Months**. Check the coverage line. A logged day has a record. An eligible day has enough data for the selected calculation. The same day can qualify for one metric and be missing from another.
+In **Moments**, scroll to **Food trends**. Select **Calories** or **Carbs, fat & protein**, then choose a period. Check the dates above the chart. The selected journal date anchors the range, up to today.
 
-- Use **See days** to inspect the dates behind a period.
-- Use **Open day** to return to the individual date.
-- Use **View chart data** to read the values as text.
+| View | Period shown |
+| --- | --- |
+| **Days** | Seven consecutive dates. Select a date to inspect it. |
+| **Weeks** | Four seven-day periods. A period can begin on any weekday. |
+| **Months** | Three calendar months. The most recent period can cover only part of a month. |
 
-An average across three eligible days describes those three days. It cannot tell you what happened on four unrecorded days. Even an eligible date may omit a snack or drink that was never entered.
+<p><img src="images/screens/trends.png" width="354" alt="Calories by week. December 11 through 17 shows a daily average of 1,650 kcal from three eligible days. The mean for the 28-day chart is 1,666 kcal."></p>
 
-[Worked example with an incomplete week](../science/journal-review.md#an-incomplete-week) · [Photo and sharing help](../help-center/moments.md) · [Privacy Policy](../about/privacy-policy.md)
+*Daily average describes the selected week. Mean describes all eligible days in the visible chart. Check both coverage lines before comparing them.*
 
-## Further reading
+A **logged** day has a food record. An **eligible** day has enough information for the chosen calculation. In this example, four days have logs and three contribute to the weekly average. The unrecorded dates and the incomplete date do not enter the calculation as zero.
 
-[Food records and measurement error](../science/references.md#dietary-assessment)
+Choose **See days** to examine a period, **Open day** for a single date or **View chart data** to read the values in text. [Follow the arithmetic for this week](../science/journal-review.md#an-incomplete-week).
+
+## Related help and sources
+
+[Missing meals, photos or chart values](../help-center/moments.md) · [Privacy Policy](../about/privacy-policy.md) · [Limitations of dietary records](../science/references.md#dietary-assessment)
+
+---
+
+[All guides](README.md) · [Help Center](../help-center/README.md) · [Contact support](../help-center/contact.md)
